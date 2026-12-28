@@ -1,0 +1,9 @@
+<nav search_view="search" color="#10B981">
+  <view name="overview" default="true" />
+  <view name="sweep_now" />
+  <view name="hit_detail" />
+  <view name="coverage" />
+  <view name="watchlist" />
+  <view name="guide" />
+  <view name="search" />
+</nav>
